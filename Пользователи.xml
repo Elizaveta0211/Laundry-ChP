@@ -1,0 +1,7 @@
+КодПользователя;Логин;Пароль;Роль;КодПартнера
+1;ivanova;manager123;manager;
+2;petrov;manager456;manager;
+3;sidorova;tech789;technologist;
+4;chistiygorod;partner111;partner;1
+5;belyvorot;partner222;partner;3
+6;himsnab;supplier111;supplier;
